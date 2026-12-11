@@ -71,4 +71,4 @@ Built and maintained by **Scott Gordon** — Principal Advisor at **[Scott Gordo
 - **2-Week AI & Cloud-Native Diagnostic:** Posture audit, RAG/PII risk scan, token unit-economics benchmark, and prioritized 90-day execution roadmap.
 - **Fractional AI & Cloud-Native Architect:** Weekly leadership sync + 24-hour async architecture & PR review SLA across Terraform/IaC, IAM, and production RAG pipelines.
 
-[scottgordon.ai](https://scottgordon.ai) · [Book a 20-Minute Fit Call](https://calendar.app.google/sXnXpsqJErrw3QUD9) · [LinkedIn](https://www.linkedin.com/in/scott-gordon-advisory/)
+[scottgordon.ai](https://scottgordon.ai) · [Book a 20-Minute Fit Call](https://calendar.app.google/sXnXpsqJErrw3QUD9) · [LinkedIn](https://www.linkedin.com/in/scottgordon-ai/)
