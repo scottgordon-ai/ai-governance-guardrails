@@ -1,6 +1,6 @@
 # AI Governance Guardrails
 
-[![CI — Guardrails, Evals & Terraform Policy](https://github.com/scott-ai-maker/ai-governance-guardrails/actions/workflows/ci.yml/badge.svg)](https://github.com/scott-ai-maker/ai-governance-guardrails/actions/workflows/ci.yml)
+[![CI — Guardrails, Evals & Terraform Policy](https://github.com/scottgordon-ai/ai-governance-guardrails/actions/workflows/ci.yml/badge.svg)](https://github.com/scottgordon-ai/ai-governance-guardrails/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 
 **Production-ready reference architecture for enterprise AI governance and hardened cloud-native foundations** — maintained by **[Scott Gordon Advisory](https://scottgordon.ai)**.
@@ -41,7 +41,7 @@ flowchart LR
 ## Quick Start (Zero API Keys Required)
 
 ```bash
-git clone https://github.com/scott-ai-maker/ai-governance-guardrails.git
+git clone https://github.com/scottgordon-ai/ai-governance-guardrails.git
 cd ai-governance-guardrails
 npm install
 
