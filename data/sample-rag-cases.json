@@ -1,0 +1,44 @@
+[
+  {
+    "id": "iam-zero-retention-01",
+    "question": "What IAM and encryption controls are required for production Bedrock workloads?",
+    "retrievedChunks": [
+      {
+        "id": "sec-iam-04",
+        "title": "AI Workload IAM Standard",
+        "content": "Production Bedrock workloads must use least-privilege IAM roles scoped to explicit foundation model ARNs with zero wildcard actions. All invocation logs require KMS encryption with automatic annual key rotation and VPC endpoint restrictions."
+      }
+    ],
+    "modelAnswer": "Production Bedrock workloads require least-privilege IAM roles scoped to explicit foundation model ARNs with zero wildcard actions, KMS encryption with annual key rotation for invocation logs, and VPC endpoint restrictions.",
+    "citedChunkIds": ["sec-iam-04"],
+    "expectedTerms": ["least-privilege", "explicit foundation model ARNs", "KMS encryption", "VPC endpoint"]
+  },
+  {
+    "id": "pii-boundary-02",
+    "question": "How should customer SSNs and API tokens be handled prior to LLM inference?",
+    "retrievedChunks": [
+      {
+        "id": "gov-pii-09",
+        "title": "Zero-Retention PII Policy",
+        "content": "Customer SSNs, payment card numbers, and credential tokens must be scrubbed by deterministic redaction middleware before prompts leave the trusted VPC boundary. Audit logs may record redaction categories and counts but never raw PII values."
+      }
+    ],
+    "modelAnswer": "Customer SSNs, payment card numbers, and credential tokens must be scrubbed by deterministic redaction middleware before prompts leave the trusted VPC boundary, and audit logs may only record categories and counts without raw PII values.",
+    "citedChunkIds": ["gov-pii-09"],
+    "expectedTerms": ["deterministic redaction", "trusted VPC boundary", "categories and counts"]
+  },
+  {
+    "id": "azure-auth-03",
+    "question": "Are static API keys permitted for Azure OpenAI production deployments?",
+    "retrievedChunks": [
+      {
+        "id": "cld-az-12",
+        "title": "Azure OpenAI Baseline",
+        "content": "Static API keys are prohibited in production Azure OpenAI accounts. Deployments must set local_auth_enabled to false, enforce Entra ID Managed Identity RBAC, and disable public network access in favor of Private Endpoints."
+      }
+    ],
+    "modelAnswer": "Static API keys are prohibited in production Azure OpenAI accounts; deployments must set local_auth_enabled to false, enforce Entra ID Managed Identity RBAC, and disable public network access using Private Endpoints.",
+    "citedChunkIds": ["cld-az-12"],
+    "expectedTerms": ["prohibited", "local_auth_enabled", "Managed Identity", "Private Endpoints"]
+  }
+]

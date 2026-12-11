@@ -1,0 +1,30 @@
+{
+  "name": "ai-governance-guardrails",
+  "version": "1.0.0",
+  "description": "Enterprise AI Governance & Cloud-Native Guardrails: Hardened AWS/Azure Terraform, PII & Injection Firewall, Strict Schema Enforcement, and RAG/FinOps Eval Harness.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Scott Gordon <scott@scottgordon.ai>",
+  "homepage": "https://scottgordon.ai",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/scott-ai-maker/ai-governance-guardrails.git"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "demo": "tsx src/evals/cli.ts demo",
+    "eval": "tsx src/evals/cli.ts eval",
+    "verify": "npm run typecheck && npm test && npm run eval"
+  },
+  "dependencies": {
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3",
+    "vitest": "^5.0.3"
+  }
+}
